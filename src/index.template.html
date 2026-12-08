@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!--
+  Meteora closed limit-order viewer — built file. EDIT src/, then run build.py.
+  Single self-contained page: no downloads, no dependencies, read-only API calls.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meteora Closed Limit Orders</title>
+<style>
+/*INLINE:styles.css*/
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>Closed limit orders <span class="sub">Meteora DLMM · Solana</span></h1>
+    <p class="muted">Read-only view of a wallet's closed <a href="https://app.meteora.ag" target="_blank" rel="noopener noreferrer">Meteora</a> limit orders, with an illustrative fill animation.</p>
+  </header>
+
+  <form id="lookup" class="lookup" autocomplete="off">
+    <label>Wallet address
+      <input id="wallet" spellcheck="false" placeholder="Solana wallet that placed the orders" required>
+    </label>
+    <label>Limit-order address <span class="muted">(optional)</span>
+      <input id="order" spellcheck="false" placeholder="Jump to one closed order">
+    </label>
+    <button id="load" class="btn primary" type="submit">Load</button>
+  </form>
+
+  <div id="status" class="status info">Enter a wallet address. Meteora's API looks orders up by wallet, so the wallet is required.</div>
+  <div id="results"></div>
+</main>
+<script>
+/*INLINE:config.js*/
+</script>
+<script>
+/*INLINE:core.js*/
+</script>
+<script>
+/*INLINE:meteora-client.js*/
+</script>
+<script>
+/*INLINE:views.js*/
+</script>
+<script>
+/*INLINE:share.js*/
+</script>
+<script>
+/*INLINE_ASSETS*/
+/*INLINE:pnl-card-view.js*/
+</script>
+<script>
+/*INLINE:app.js*/
+</script>
+</body>
+</html>
